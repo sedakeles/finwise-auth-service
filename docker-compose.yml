@@ -1,0 +1,10 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: finwise-postgres
+    environment:
+      POSTGRES_DB: finwise_auth
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
